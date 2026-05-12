@@ -1,0 +1,38 @@
+{
+  "usuarioPost_errores": {
+    "nombre": "ab",
+    "correo": "correo_invalido_sin_arroba",
+    "saldo": -50,
+    "pais": 123
+  },
+  "usuarioActualizarSaldo_errores": {
+    "id": "id_no_valido_de_mongo",
+    "ganancia": "no_soy_un_numero"
+  },
+  "usuarioEliminar_errores": {
+    "id": "123",
+    "eliminarApuestas": "quiza"
+  },
+  "eventoPost_errores": {
+    "nombre": "Ev",
+    "fecha": "2020-01-01",
+    "estado": "estado_invalido",
+    "participantesMaximos": -5
+  },
+  "eventoActualizarCuota_errores": {
+    "id": "fake_id",
+    "cuota_visitante": 0.5
+  },
+  "apuestaPost_errores": {
+    "usuarioId": "invalido",
+    "eventoId": "invalido2",
+    "monto": -10,
+    "prediccion": "Y",
+    "cuota": 0.8,
+    "estado": "terminada"
+  },
+  "apuestaActualizarEstado_errores": {
+    "id": "bad_id",
+    "estado": "empatada"
+  }
+}
